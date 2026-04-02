@@ -1,0 +1,92 @@
+export const initialTransactions = [
+  {
+    id: '1',
+    title: 'Salary',
+    amount: 5000,
+    category: 'Income',
+    type: 'Income',
+    date: '2026-03-01T09:00:00.000Z',
+  },
+  {
+    id: '2',
+    title: 'Grocery Run',
+    amount: 150,
+    category: 'Food',
+    type: 'Expense',
+    date: '2026-03-02T14:30:00.000Z',
+  },
+  {
+    id: '3',
+    title: 'Electricity Bill',
+    amount: 90,
+    category: 'Housing',
+    type: 'Expense',
+    date: '2026-03-05T10:15:00.000Z',
+  },
+  {
+    id: '4',
+    title: 'Netflix Subscription',
+    amount: 15,
+    category: 'Entertainment',
+    type: 'Expense',
+    date: '2026-03-10T08:00:00.000Z',
+  },
+  {
+    id: '5',
+    title: 'Uber to Work',
+    amount: 25,
+    category: 'Transport',
+    type: 'Expense',
+    date: '2026-03-12T07:45:00.000Z',
+  },
+  {
+    id: '6',
+    title: 'Freelance Design',
+    amount: 800,
+    category: 'Income',
+    type: 'Income',
+    date: '2026-03-15T16:20:00.000Z',
+  },
+  {
+    id: '7',
+    title: 'Dinner at Restaurant',
+    amount: 85,
+    category: 'Food',
+    type: 'Expense',
+    date: '2026-03-18T20:00:00.000Z',
+  },
+  {
+    id: '8',
+    title: 'New Headphones',
+    amount: 120,
+    category: 'Shopping',
+    type: 'Expense',
+    date: '2026-03-22T12:00:00.000Z',
+  },
+  {
+    id: '9',
+    title: 'Gas Station',
+    amount: 40,
+    category: 'Transport',
+    type: 'Expense',
+    date: '2026-03-25T11:10:00.000Z',
+  },
+  {
+    id: '10',
+    title: 'Gym Membership',
+    amount: 60,
+    category: 'Housing',
+    type: 'Expense',
+    date: '2026-03-28T09:00:00.000Z',
+  }
+];
+
+export const categories = [
+  'Food',
+  'Shopping',
+  'Transport',
+  'Entertainment',
+  'Housing',
+  'Income',
+  'Others'
+];
